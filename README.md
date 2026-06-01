@@ -68,5 +68,5 @@ python3 validate_output.py
 ## 🎯 Interview Talking Points
 - "I treated Claude's output as a system under test and built a quality gate on top of it"
 - "I enforced structured JSON responses to make AI output reliably parseable"
-- "The validator catches gaps a human might miss — missing edge cases, vague titles, no expected result"
-- "AI-generated cases are a starting point — human review is still required for business logic"
+- "The validator catches gaps a human might miss  missing edge cases, vague titles, no expected result"
+- "AI-generated cases are a starting point  human review is still required for business logic"
