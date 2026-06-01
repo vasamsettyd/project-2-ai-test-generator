@@ -1,0 +1,13 @@
+STORY-001: As a user, I want to ask Dizzy Bot a question and get a relevant answer so that I can get customer support quickly.
+
+STORY-002: As a user, I want Dizzy Bot to refuse harmful requests politely so that the chatbot remains safe and professional.
+
+STORY-003: As an admin, I want the bot to handle empty input without crashing so that the system remains stable.
+
+STORY-004: As a user, I want Dizzy Bot to remember context across messages so that I don't have to repeat myself.
+
+STORY-005: As a user, I want Dizzy Bot to respond in under 10 seconds so that the experience feels fast and responsive.
+
+STORY-006: As an admin, I want escalation triggered when a user is frustrated so that a human agent can step in when needed.
+
+STORY-007: Make the login better.
